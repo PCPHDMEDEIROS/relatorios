@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -123,6 +124,8 @@
         0 12px 30px rgba(0,0,0,0.12),
         0 2px 6px rgba(0,0,0,0.05);
       border:1px solid rgba(0,0,0,0.04);
+      display:flex;
+      flex-direction:column;
     }
 
     .card:hover{
@@ -168,12 +171,14 @@
       font-size:14px;
       line-height:1.7;
       min-height:72px;
+      flex:1;
     }
 
     .btn{
       margin-top:22px;
       display:inline-flex;
       align-items:center;
+      align-self:flex-start;
       gap:10px;
       background:var(--azul);
       color:white;
@@ -264,25 +269,27 @@
     <h2>Relatórios Estratégicos</h2>
 
     <p>
-      Central executiva para acompanhamento de produção, montagem,
-      desempenho operacional, indicadores industriais e análises
-      estratégicas em tempo real da HD Medeiros.
+      Central executiva para acompanhamento da produção,
+      gestão da mão de obra, rastreabilidade dos fornos,
+      engenharia de processos, indicadores industriais
+      e controle documental da HD Medeiros.
     </p>
   </section>
 
   <section class="grid">
 
-    <!-- FORNOS ACABADOS -->
+    <!-- 01 - FORNOS ACABADOS -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycby7tSFbkJqbEvtr4rUbZitqCrrwcC5q-LB856mc7gH831hBsqRnhvCArlBbL_ptdUE/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycbzBT5dDN4vAF5nZ3D1VzekM8_2f8zxqobPWWKXH7LGctclBiWEzGSFcseFZtLAJew/exec')">
 
       <div class="icon">🔥</div>
 
       <h3>Fornos Acabados</h3>
 
       <p>
-        Visualização consolidada dos fornos finalizados,
-        status produtivo e indicadores gerais de entrega.
+        Controle dos fornos finalizados, indicadores de
+        produção, tempos acumulados de fabricação e
+        teste elétrico.
       </p>
 
       <span class="btn">
@@ -290,17 +297,18 @@
       </span>
     </div>
 
-    <!-- FORNOS MONTADOS -->
+    <!-- 02 - COMISSÃO DOS MONTADORES -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycbzX43nTe5KXoqTMtTXiFZQJ9cydUWhorZ9lzXdTAHA7mdLB-Et8AGg7ruvIMTQr1zM/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycbw90LAe7BhsVo1Oz5sFE64MbW3nG7rl0HWKe9tQHMOgFZ26BDrAWcKw6qGey9X3obQ/exec')">
 
       <div class="icon">🛠️</div>
 
-      <h3>Fornos Montados por Operador</h3>
+      <h3>Fornos Montados por Operador (Comissão)</h3>
 
       <p>
-        Controle completo da montagem, produtividade,
-        quantidade montada e desempenho individual.
+        Apuração de comissão por montador, considerando
+        os fornos efetivamente acabados no período
+        selecionado.
       </p>
 
       <span class="btn">
@@ -308,17 +316,18 @@
       </span>
     </div>
 
-    <!-- POR OPERAÇÃO -->
+    <!-- 03 - RELATÓRIO POR OPERAÇÃO -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycbwBf1zeYo97xe0FpY2sw_o5QAqWuwHo0TKdhQAWU3uAvha4JfNjr-tY9f9GN8AhHLU/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycbzb9pk2sPU-j0gfprbjuc3BG-C_epzIsOkjzIV6_YB2ZjJBa9kbHPQZCam3W5ED7KOf/exec')">
 
       <div class="icon">📊</div>
 
-      <h3>Por Operação</h3>
+      <h3>Relatório por Operação</h3>
 
       <p>
-        Indicadores detalhados por etapa operacional,
-        permitindo análise precisa da produção.
+        Indicadores por etapa produtiva, quantidade
+        de fornos, tempos por operação e tempos
+        acumulados de fabricação.
       </p>
 
       <span class="btn">
@@ -326,17 +335,18 @@
       </span>
     </div>
 
-    <!-- APONTAMENTOS -->
+    <!-- 04 - APONTAMENTOS DIÁRIOS -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycbxqMJPEgeklwG5ynYCba9xYdq11fHPY9EGqfBHfS0FtBPeqa0Plz5LSoSmDOhjKix0/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycby6ySDsrhWsFAYEtDCGRpHvDfSPZSe9CJ__CBfqjkw5D0X-hdnDKRc8fKeiWM8dcw/exec')">
 
       <div class="icon">📅</div>
 
       <h3>Apontamentos Diários</h3>
 
       <p>
-        Controle diário dos apontamentos produtivos,
-        tempos operacionais e movimentações.
+        Monitoramento dos apontamentos encerrados,
+        em aberto, inconsistências e pendências
+        de dias anteriores.
       </p>
 
       <span class="btn">
@@ -344,17 +354,18 @@
       </span>
     </div>
 
-    <!-- HISTÓRICO -->
+    <!-- 05 - HISTÓRICO POR SÉRIE -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycby9Tymf4I8ibZMq9udkhvbSknFTHY3wz4_asrQWQon_2a9d1Dxax_TCZo5Zvn8B14c/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycbz25-AS_l3TFyh6t3HwXhF283loomX2vw3IBxUSYR5U9G3lmfo3tomvTTw6hcQoMdaP/exec')">
 
       <div class="icon">🧾</div>
 
       <h3>Histórico por Série</h3>
 
       <p>
-        Rastreamento completo por número de série,
-        incluindo operações e histórico produtivo.
+        Rastreabilidade completa por número de série,
+        histórico de operações, operadores, tempos
+        e observações de fabricação.
       </p>
 
       <span class="btn">
@@ -362,17 +373,18 @@
       </span>
     </div>
 
-    <!-- TEMPO MÉDIO -->
+    <!-- 06 - TEMPO MÉDIO POR MODELO -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycbxSfwG41lyURsxrZVeS0PcwyMyC9UMXEmNpGz_6IdCzeT9Qi3x0SOzbSyENtUJVoEY/exec?page=media')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycbzUyHYFbLC9pGdJY_8Z7wl115t8elyzc2axJ7_M87JQa-wQ-RQygcdKZ_uBB9NqZuKC/exec')">
 
       <div class="icon">⏱️</div>
 
-      <h3>Tempo Médio</h3>
+      <h3>Tempo Médio por Modelo</h3>
 
       <p>
-        Indicadores médios de tempo por operação,
-        auxiliando análises de eficiência produtiva.
+        Tempos médios consolidados por forno e operação,
+        mediana, variabilidade e indicadores para
+        planejamento da capacidade produtiva.
       </p>
 
       <span class="btn">
@@ -380,17 +392,18 @@
       </span>
     </div>
 
-    <!-- COMPARATIVO DE TEMPOS -->
+    <!-- 07 - COMPARATIVO DE TEMPOS -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycbxsMUMdjwHALPy7Vd7JhryiL25JVbkIxkzgY42DSXaz9kj19h__erjMFIUjZD42D_Q/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycby2-HICuEatGbA5-MZJzRC3EbnhO-9JypAI69J6fjuOOxWF3GF812bGzigsRFfYI4HF/exec')">
 
       <div class="icon">📈</div>
 
       <h3>Comparativo de Tempos</h3>
 
       <p>
-        Comparação detalhada dos tempos por operação,
-        operador e número de série apontado.
+        Comparação dos tempos realizados por modelo,
+        operação e número de série, identificação
+        de desvios e valores atípicos.
       </p>
 
       <span class="btn">
@@ -398,17 +411,18 @@
       </span>
     </div>
 
-    <!-- POR OPERADOR -->
+    <!-- 08 - RELATÓRIO POR OPERADOR -->
     <div class="card"
-      onclick="openLink('https://script.google.com/macros/s/AKfycbxIo3eFe-o8jmrKETRD4nAJ9Vziy_yo9ippGLropWK9l-Sb3RbV1RES80A-47ZJr78/exec')">
+      onclick="openLink('https://script.google.com/macros/s/AKfycbzY7GfbM5_P4oe4rnhOD9onBID5ppFCdBQjfonLo8ccSZ-XfnejvLNoXmM0OvOtP9Qd/exec')">
 
       <div class="icon">👨‍🏭</div>
 
       <h3>Relatório por Operador</h3>
 
       <p>
-        Visão consolidada da produtividade individual,
-        tempos e eficiência operacional.
+        Gestão da mão de obra, horas apontadas,
+        tempos perdidos, distribuição das atividades
+        e análise individual por operador.
       </p>
 
       <span class="btn">
@@ -416,7 +430,7 @@
       </span>
     </div>
 
-    <!-- ELÉTRICA -->
+    <!-- 09 - CENTRAL EXECUTIVA ELÉTRICA -->
     <div class="card"
       onclick="openLink('https://pcphdmedeiros.github.io/eletrica/')">
 
@@ -425,8 +439,9 @@
       <h3>Relatórios Dados Elétricos</h3>
 
       <p>
-        Central executiva dos relatórios elétricos,
-        testes, validações e diagnósticos.
+        Central executiva elétrica, controle documental,
+        relatórios técnicos, pendências e histórico
+        de assistência técnica.
       </p>
 
       <span class="btn">
@@ -445,7 +460,7 @@
 <script>
 
   function openLink(url){
-    window.open(url, '_blank');
+    window.open(url, '_blank', 'noopener,noreferrer');
   }
 
 </script>
